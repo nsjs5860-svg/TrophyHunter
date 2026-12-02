@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trophy Hunter</title>
+<style>
+:root{--bg:#090711;--panel:#151021;--panel2:#20152f;--purple:#9b5cff;--text:#f5efff;--muted:#b9accb;--gold:#ffc857}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#291443 0,transparent 38%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif}
+header{padding:26px 5vw 18px;border-bottom:1px solid #352348;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-size:26px;font-weight:800;letter-spacing:.3px}.brand span{color:var(--purple)}
+.tag{color:var(--muted);font-size:13px;margin-top:6px}
+nav{display:flex;gap:9px;flex-wrap:wrap;padding:18px 5vw}
+nav button,.filter{border:1px solid #493260;background:#171021;color:var(--text);padding:10px 16px;border-radius:10px;cursor:pointer}
+nav button.active,nav button:hover{background:#6f35b5;border-color:#a66cff}
+main{padding:8px 5vw 40px;max-width:1300px;margin:auto}
+.hero{background:linear-gradient(115deg,#28143d,#171021 65%);border:1px solid #4a3065;border-radius:18px;padding:25px;margin-bottom:22px}
+h1{font-size:25px;margin:0 0 8px}.sub{color:var(--muted);line-height:1.8}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0}
+.stat,.game,.notice{background:var(--panel);border:1px solid #30223f;border-radius:15px;padding:18px}
+.stat strong{display:block;font-size:25px;color:var(--purple);margin-bottom:5px}.stat small{color:var(--muted)}
+.section-title{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:25px 0 14px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.game h3{margin:0 0 7px}.game p{color:var(--muted);font-size:13px;margin:0 0 14px}
+.progress{height:9px;background:#30243c;border-radius:9px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,#7136b5,#c18aff);border-radius:9px}
+.meta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-top:9px}
+.trophies{display:grid;gap:10px}.trophy{display:flex;align-items:center;gap:13px;background:var(--panel);border:1px solid #30223f;padding:13px;border-radius:12px}
+.medal{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#342348;color:var(--gold);font-size:19px;flex:none}
+.trophy b{display:block}.trophy small{color:var(--muted)}
+footer{padding:20px 5vw;color:#897c9b;text-align:center;border-top:1px solid #2d203a;font-size:12px}
+@media(max-width:600px){.stats{grid-template-columns:1fr}.brand{font-size:22px}}
+</style>
+</head>
+<body>
+<header><div><div class="brand">🏆 TROPHY <span>HUNTER</span></div><div class="tag">لوحة متابعة إنجازات الألعاب</div></div><div class="tag">نسخة تجريبية للواجهة · PS4</div></header>
+<nav>
+<button class="active" data-tab="home">الرئيسية</button>
+<button data-tab="games">ألعابي</button>
+<button data-tab="trophies">التروفيات</button>
+<button data-tab="rare">النادرة</button>
+</nav>
+<main id="app">
+<section class="hero"><h1>مرحباً بك في Trophy Hunter</h1><div class="sub">تابع تقدمك في الألعاب، واستعرض أنواع التروفيات ونسبة الإنجاز من مكان واحد.</div></section>
+<div class="stats">
+<div class="stat"><strong id="total">١٢</strong><small>تروفي تجريبي</small></div>
+<div class="stat"><strong>٣</strong><small>ألعاب في القائمة</small></div>
+<div class="stat"><strong>٢٥٪</strong><small>متوسط الإنجاز التجريبي</small></div>
+</div>
+<div class="section-title"><h2>ألعابك</h2><span class="tag">بيانات توضيحية</span></div>
+<div class="games">
+<article class="game"><h3>Grand Theft Auto V</h3><p>جراند ثفت أوتو ٥</p><div class="progress"><i style="width:35%"></i></div><div class="meta"><span>التقدم</span><b>٣٥٪</b></div></article>
+<article class="game"><h3>Fortnite</h3><p>فورتنايت</p><div class="progress"><i style="width:20%"></i></div><div class="meta"><span>التقدم</span><b>٢٠٪</b></div></article>
+<article class="game"><h3>Call of Duty</h3><p>كول أوف ديوتي</p><div class="progress"><i style="width:10%"></i></div><div class="meta"><span>التقدم</span><b>١٠٪</b></div></article>
+</div>
+<div class="section-title"><h2>آخر التروفيات</h2></div>
+<div class="trophies">
+<div class="trophy"><div class="medal">🥇</div><div><b>إنجاز ذهبي تجريبي</b><small>اسم توضيحي فقط · غير مرتبط بحساب PSN</small></div></div>
+<div class="trophy"><div class="medal">🥈</div><div><b>إنجاز فضي تجريبي</b><small>اسم توضيحي فقط · غير مرتبط بحساب PSN</small></div></div>
+<div class="trophy"><div class="medal">🥉</div><div><b>إنجاز برونزي تجريبي</b><small>اسم توضيحي فقط · غير مرتبط بحساب PSN</small></div></div>
+</div>
+</main>
+<footer>هذه واجهة أولية ببيانات تجريبية. لا تتصل بـ PSN ولا تفتح أو تزامن تروفيات حقيقية.</footer>
+<script>
+const buttons=[...document.querySelectorAll('nav button')];
+buttons.forEach(b=>b.addEventListener('click',()=>{
+ buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');
+ const title={home:'الرئيسية',games:'ألعابي',trophies:'التروفيات',rare:'التروفيات النادرة'}[b.dataset.tab];
+ document.querySelector('.hero h1').textContent=title;
+ document.querySelector('.hero .sub').textContent=
+ b.dataset.tab==='rare'?'هنا ستظهر التروفيات النادرة عند ربط مصدر بيانات مدعوم.':
+ b.dataset.tab==='trophies'?'استعرض التروفيات حسب النوع وحالة الإنجاز.':
+ b.dataset.tab==='games'?'قائمة الألعاب ونسب التقدم — البيانات الحالية تجريبية.':
+ 'تابع تقدمك في الألعاب، واستعرض أنواع التروفيات ونسبة الإنجاز من مكان واحد.';
+}));
+</script>
+</body></html>
